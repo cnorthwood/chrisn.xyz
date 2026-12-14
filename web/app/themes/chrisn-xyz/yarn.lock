@@ -865,10 +865,10 @@
   resolved "https://registry.yarnpkg.com/@rolldown/pluginutils/-/pluginutils-1.1.2.tgz#938f93995261db0ba95104e81a6e3524b6eb5697"
   integrity sha512-9r1cDtD0TxNBF9lVoW3Xj29xy+K+6581w4SN++wpqCDp+PG7i6hL1iU6H3pxy0ULkApALahn4s8uvN/AsKAIWA==
 
-"@trivago/prettier-plugin-sort-imports@^6.0.3":
-  version "6.1.2"
-  resolved "https://registry.yarnpkg.com/@trivago/prettier-plugin-sort-imports/-/prettier-plugin-sort-imports-6.1.2.tgz#973b59bb77b29205351b08871c599a78f15971c7"
-  integrity sha512-655qf8TVMu+KqTYMnw0b+2pDZ4oXDYeyOTvLy5XZjqd7drLb9KgYG/Dcy1+lrMvfvjSEQazakMvP8HN0bznUvA==
+"@trivago/prettier-plugin-sort-imports@^7.0.0":
+  version "7.0.0"
+  resolved "https://registry.yarnpkg.com/@trivago/prettier-plugin-sort-imports/-/prettier-plugin-sort-imports-7.0.0.tgz#2384ece38356936de81fa575990e59f2e00f0b44"
+  integrity sha512-2VKIMHq4BdSXW8599MhXWDT4C2VL9DAwYOkWywd9sGuEpZJ/ICzZ2giP4jGuS2L9i1ztbw04+LDKkEmVYKc4nA==
   dependencies:
     "@babel/generator" "^7.28.0"
     "@babel/parser" "^7.28.0"

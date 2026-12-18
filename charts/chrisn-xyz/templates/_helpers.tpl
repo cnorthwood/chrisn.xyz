@@ -36,6 +36,7 @@ Common labels
 {{- define "chrisn-xyz.labels" -}}
 helm.sh/chart: {{ include "chrisn-xyz.chart" . }}
 {{ include "chrisn-xyz.selectorLabels" . }}
+{{ include "chrisn-xyz.partOfLabel" . }}
 {{- if .Chart.AppVersion }}
 app.kubernetes.io/version: {{ .Chart.AppVersion | quote }}
 {{- end }}
@@ -48,4 +49,16 @@ Selector labels
 {{- define "chrisn-xyz.selectorLabels" -}}
 app.kubernetes.io/name: {{ include "chrisn-xyz.name" . }}
 app.kubernetes.io/instance: {{ .Release.Name }}
+{{- end }}
+
+{{/*
+The app this belongs to, for coven's alerts (see docs/deploying-apps.md in omelette-gay/coven). By coven's convention it
+is the app's namespace. Not a selector label, as a Deployment's selector can't change
+*/}}
+{{- define "chrisn-xyz.partOf" -}}
+chrisn-xyz
+{{- end }}
+
+{{- define "chrisn-xyz.partOfLabel" -}}
+app.kubernetes.io/part-of: {{ include "chrisn-xyz.partOf" . }}
 {{- end }}

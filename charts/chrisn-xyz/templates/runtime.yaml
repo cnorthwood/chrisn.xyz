@@ -18,6 +18,7 @@ spec:
     metadata:
       labels:
         {{- include "chrisn-xyz.selectorLabels" . | nindent 8 }}
+        {{- include "chrisn-xyz.partOfLabel" . | nindent 8 }}
       annotations:
         {{- with .Values.podAnnotations }}
         {{- toYaml . | nindent 8 }}

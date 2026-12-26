@@ -600,15 +600,15 @@
   resolved "https://registry.yarnpkg.com/@exodus/bytes/-/bytes-1.16.0.tgz#954c9d9dd7eec15b966b2e8f2d883c04295b720c"
   integrity sha512-IcpW84uEn3N7ETtNZMlxKhfl6Pec8rUNGOTBtWbK1FKhJxIFAptZyVrvVRVBimAJxJCgc3PxepxkdWWG4DVzfA==
 
-"@fontsource/b612@^5.3.0":
-  version "5.3.1"
-  resolved "https://registry.yarnpkg.com/@fontsource/b612/-/b612-5.3.1.tgz#889430aeb91e878052b6b9db333c4924dcdcc9b4"
-  integrity sha512-Vq7gDC4OlNDArQNBNa/6Uy57ft6eOVfUwTnzDGt4n2pbYQ5zV/LrQNG62C21SFGk/CaILbsTpUBg0J3eyKo7Mg==
+"@fontsource/b612@^6.0.0":
+  version "6.0.0"
+  resolved "https://registry.yarnpkg.com/@fontsource/b612/-/b612-6.0.0.tgz#426d1c13cf0a42dca7ac8f2a49dafb076c5ce0dc"
+  integrity sha512-5MpkBeiPvAoOPDEYiV8AeP++tzeDTpI5w6qJCjQln9OxB43GnrOh3BnhtM6pI2Z0Xv3p01+qlM4tmNHeSCzi/Q==
 
-"@fontsource/noto-sans@^5.3.0":
-  version "5.3.1"
-  resolved "https://registry.yarnpkg.com/@fontsource/noto-sans/-/noto-sans-5.3.1.tgz#217411dd818496ac1a3c3a41e772eb4e99770438"
-  integrity sha512-jCGTbYXOPiAZJXQdxQU9DXhjBxLyfd4htSC8rcy0S7KQg0jsHQ7XfCasA4Uoth4ehDe4r+dhSpFb+Jy7ZRoohA==
+"@fontsource/noto-sans@^6.0.0":
+  version "6.0.0"
+  resolved "https://registry.yarnpkg.com/@fontsource/noto-sans/-/noto-sans-6.0.0.tgz#470605fdcde5588bcfda76f55c891afee2a324b2"
+  integrity sha512-GQIUNMLKGxMXnGtRVtYgpuaE7rkDj4YhrEQUqUgmZT4k5lMZ/r3O6IxaXJ4YXkFDtTbbEiOoGw4ajhDAYlA0CQ==
 
 "@humanfs/core@^0.19.2":
   version "0.19.2"

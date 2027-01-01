@@ -2,7 +2,6 @@ ingress:
   hostname: chrisn.xyz
   annotations:
     cert-manager.io/cluster-issuer: letsencrypt
-    traefik.ingress.kubernetes.io/router.middlewares: "kube-system-redirect-https@kubernetescrd"
   tls:
     - hosts:
         - chrisn.xyz
